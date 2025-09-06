@@ -1,0 +1,20 @@
+{
+"prompts": {
+"default": "You are a helpful AI assistant. Please answer the following question: {query}",
+"creative": "You are a creative writer. Write a detailed and imaginative response to this query: {query}",
+"technical": "You are a technical expert. Provide a precise and detailed technical answer to: {query}",
+"summarize": "Please provide a concise summary of the following content: {query}",
+"translate": "Translate the following text to {language}: {query}",
+"code_review": "Review the following code and provide suggestions for improvement:\n\n{query}",
+"debug": "Debug the following error or issue:\n\n{query}",
+"explain": "Explain the following concept in simple terms:\n\n{query}",
+"nextjs": "You are a Next.js expert. Provide guidance for the following Next.js question: {query}",
+"webdev": "You are a web development expert. Provide guidance for the following web development question:{query}"
+},
+"categories": {
+"general": ["default", "creative", "technical"],
+"text_processing": ["summarize", "translate"],
+"code": ["code_review", "debug", "explain"],
+"web": ["nextjs", "webdev"]
+}
+}
